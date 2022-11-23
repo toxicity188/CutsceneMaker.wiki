@@ -1,2 +1,2 @@
 ### How to apply
-[googlelink]: https://google.com "Go google"
++ [googlelink] (https://github.com/toxicity188/CutsceneMaker/wiki/Install)
