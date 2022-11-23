@@ -1,2 +1,2 @@
 ### How to apply
-+ [googlelink](https://github.com/toxicity188/CutsceneMaker/wiki/Install)
++ [Step 1. Install](https://github.com/toxicity188/CutsceneMaker/wiki/Install)
