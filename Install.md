@@ -1,4 +1,4 @@
-# Step 1. Install
+# Step 1. 플러그인 설치
 ![1](https://user-images.githubusercontent.com/114675706/203546643-7576099a-c09d-428f-9e5d-813a52931df1.png)  
 CutsceneMaker.jar 파일을 다운로드 하여 주세요.
 
